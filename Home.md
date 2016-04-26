@@ -7,18 +7,20 @@ Table of Contents:
 * Modules
  * Create connection
 
-#### 1. Create single connection 
+## 1. Create single connection 
 To create single connection to the server with running `mongod` instance, you need to open 'MongoDB Connections' window and click 'Create' link. [screenshot]
 > Tips: use `Ctrl+N` to open Connections window
 
 Next fields are available for editing on the 'Connection' tab:  
-+ "Name"   
-Choose any connection name that will help you to identify this connection.  
 
-+ "Address"  
-Specify `host` and `port` of MongoDB server. Host can be either IPv4, IPv6 or domain name.
+ Field Name | Description    
+ :--- | :---    
+ Name | Choose any connection name that will help you to identify this connection     
+ Address | Specify `host` and `port` of MongoDB server. Host can be either IPv4, IPv6 or domain name 
    
->#####Example  
+      
+ 
+>#####Example   
 >To connect to `mongod` running on the _local_ machine on port _27018_ :  
 >you would use an address contains the following:  
 >`127.0.0.1:27018`  
@@ -31,3 +33,8 @@ Specify `host` and `port` of MongoDB server. Host can be either IPv4, IPv6 or do
 :exclamation: **Note:** for now we have disabled feature that allows user to connect from URL string. So if you have next URL  
 `mongodb://db.examplename.net:27017/`, you need to set next address on the Connections Settings window:  
 `db.examplename.net:27017`
+
+   
+## 2. Create single connection with authentication enabled
+## 3. Create connection to Replica Set
+## 4. Create connection using SSH tunnel
