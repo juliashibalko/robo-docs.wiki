@@ -1,3 +1,9 @@
+* Create single connection  
+* Create single connection with authentication enabled  
+* Create connection to Replica Set  
+* Create connection using SSH tunnel
+
+
 ### Create single connection 
 To create single connection to the server with running `mongod` instance, you need to open 'MongoDB Connections' window and click 'Create' link. [screenshot]
 > Tips: use `Ctrl+N` to open Connections window
