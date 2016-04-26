@@ -27,7 +27,7 @@ Next fields are available for editing on the 'Connection' tab:
 >use next address:  
 >`testdom.mongolab.com:27202`  
 
-:exclamation: **Note:$ for now we have disabled feature that allows user to connect from URL string. So if you have next URL `mongodb://db.examplename.net:27017/`, you need to set next address on the Connections Settings window: `db.examplename.net:27017`
+:exclamation: **Note:** for now we have disabled feature that allows user to connect from URL string. So if you have next URL `mongodb://db.examplename.net:27017/`, you need to set next address on the Connections Settings window: `db.examplename.net:27017`
 
    
 ## Create single connection with authentication enabled
