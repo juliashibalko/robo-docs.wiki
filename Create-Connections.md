@@ -23,7 +23,7 @@ Next fields are available for editing on the 'Connection' tab:
 >`127.0.0.1:27018`  
   
 
->To connect to a remote server running on _testdom.mongolab.com_ on port _27202_ hosted on [mLab (ex-MongoLab)](https://mlab.com/)  
+>To connect to a remote server running on _testdom.mongolab.com_ on port _27202_ hosted on [mLab](https://mlab.com/)  
 >use next address:  
 >`testdom.mongolab.com:27202`  
 
