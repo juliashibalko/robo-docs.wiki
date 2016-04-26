@@ -8,7 +8,4 @@ Table of Contents:
 + Installation Guide  
 + User Manual  
  * Create connection
-  * Create single connection  
-  * Create single connection with authentication enabled  
-  * Create connection to Replica Set  
-  * Create connection using SSH tunnel
+  
