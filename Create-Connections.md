@@ -1,4 +1,4 @@
-* Create single connection  
+* [Create single connection](https://github.com/juliashibalko/robo-docs/wiki/Create-Connections#create-single-connection)
 * Create single connection with authentication enabled  
 * Create connection to Replica Set  
 * Create connection using SSH tunnel
