@@ -43,7 +43,13 @@ Next fields are available for editing on the 'Authentication' tab:
  Database| Specifies the database in which the user is created     
  User Name | Specifies a username with which to authenticate to a MongoDB database that uses authentication. 
  Password | Specifies a password with which to authenticate to a MongoDB database that uses authentication.   
- Auth Mechanism | Specifies the authentication mechanism the `mongo` instance uses to authenticate to the mongod or mongos. 
+ Auth Mechanism | Specifies the authentication mechanism the `mongo` instance uses to authenticate to the `mongod` or `mongos`.
+
+#####Authentication Mechanism
+ Mechanism Name | Description    
+ :--- | :---    
+ SCRAM-SHA-1 | Default mechanism for MongoDB from 3.0 version.      
+ MongoDB-CR | Specifies a username with which to authenticate to a MongoDB database that uses authentication.  
    
 
 
