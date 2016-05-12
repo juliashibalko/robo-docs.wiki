@@ -50,7 +50,7 @@ Next fields are available for editing on the 'Authentication' tab:
  Mechanism Name | Description    
  :--- | :---    
  SCRAM-SHA-1 | Default mechanism for MongoDB from 3.0 version.      
- MongoDB-CR | Specifies a username with which to authenticate to a MongoDB database that uses authentication.  
+ MongoDB-CR | Was default mechanism for MongoDB till 2.6 version. 
    
 
 
