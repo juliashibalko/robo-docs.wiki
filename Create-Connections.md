@@ -28,12 +28,26 @@ Next fields are available for editing on the 'Connection' tab:
 >`testdom.mongolab.com:27202`  
 
 :exclamation: **Note:** for now we have disabled feature that allows user to connect from URL string. So if you have next URL `mongodb://db.examplename.net:27017/`, you need to set next address on the Connections Settings window: `db.examplename.net:27017`
-
-   
+    
+    
+    
 ## Create single connection with authorization enabled
 If 'mongod' process is running with option `--auth`, authentication need to be performed. 
-To create single connection to the server with running `mongod` instance, you need to open 'MongoDB Connections' window and click 'Create' link. [screenshot]
-> Tips: use `Ctrl+N` to open Connections window
+To create such connection, open 'MongoDB Connections' window and click 'Create' link. [screenshot] Specify connection name and address on 'Connection' tab.   
+To perform authentication switch to 'Authentication' tab, check 'Perform authentication' and fill in all fields.   
+
+Next fields are available for editing on the 'Authentication' tab:  
+
+ Field Name | Description    
+ :--- | :---    
+ Database| Specifies the database in which the user is created     
+ User Name | Specifies a username with which to authenticate to a MongoDB database that uses authentication. 
+ Password | Specifies a password with which to authenticate to a MongoDB database that uses authentication.   
+ Auth Mechanism | Specifies the authentication mechanism the `mongo` instance uses to authenticate to the mongod or mongos. 
+   
+
+
+
 
 ## Create connection to Replica Set
 ## Create connection using SSH tunnel
