@@ -5,10 +5,10 @@
 
 
 ## Create single connection 
-To create single connection to the server with running `mongod` instance, open 'MongoDB Connections' window and click 'Create' link. [screenshot]
+To create single connection to the server with running `mongod` instance, open *MongoDB Connections* window and click *Create* link. [screenshot]
 > Tips: use `Ctrl+N` to open Connections window
 
-Next fields are available for editing on the 'Connection' tab:  
+Next fields are available for editing on the *Connection* tab:  
 
  Field Name | Description    
  :--- | :---    
@@ -33,11 +33,11 @@ Next fields are available for editing on the 'Connection' tab:
       
  
 ## Create single connection with authorization enabled
-If 'mongod' process is running with option `--auth`, authentication need to be performed. 
-To create such connection, open 'MongoDB Connections' window and click 'Create' link. [screenshot] Specify connection name and address on 'Connection' tab.   
-To perform authentication switch to 'Authentication' tab, check 'Perform authentication' and fill in all fields.   
+If `mongod` process is running with option `--auth`, authentication need to be performed. 
+To create such connection, open *MongoDB Connections* window and click *Create* link. [screenshot] Specify connection name and address on *Connection* tab.   
+To perform authentication switch to *Authentication* tab, check *Perform authentication* and fill in all fields.   
 
-Next fields are available for editing on the 'Authentication' tab:  
+Next fields are available for editing on the *Authentication* tab:  
 
  Field Name | Description    
  :--- | :---    
