@@ -49,8 +49,8 @@ Next fields are available for editing on the 'Authentication' tab:
 #####Authentication Mechanism
  Mechanism Name | Description | Versions supported in        
  :--- | :--- | :---    
- SCRAM-SHA-1 | Password-based challenge–response authentication mechanism | Use this mechanism for MongoDB from 3.0 version and later.      
- MongoDB-CR | Challenge-response mechanism that authenticates users through passwords | Mechanism needs to be used for MongoDB till 2.6 version and earlier. 
+ SCRAM-SHA-1 | Password-based challenge–response authentication mechanism |  From 3.0 and the recent.      
+ MongoDB-CR | Challenge-response mechanism that authenticates users through passwords | Up to 2.6 incl. 
    
 To learn more about Authentication mechanisms follow [the next link](https://docs.mongodb.com/manual/core/authentication-mechanisms/).
 
