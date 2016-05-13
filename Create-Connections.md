@@ -1,7 +1,7 @@
 * [Create single connection](https://github.com/juliashibalko/robo-docs/wiki/Create-Connections#create-single-connection)
 * [Create single connection with authentication enabled](https://github.com/juliashibalko/robo-docs/wiki/Create-Connections#create-single-connection-with-authorization-enabled)  
-* [Create connection to Replica Set](https://github.com/juliashibalko/robo-docs/wiki/Create-Connections/Create-connection-to-replica-set)  
-* [Create connection using SSH tunnel](https://github.com/juliashibalko/robo-docs/wiki/Create-Connections/Create-connection-using-ssh-tunnel)
+* [Create connection to Replica Set](https://github.com/juliashibalko/robo-docs/wiki/Create-Connections#create-connection-to-replica-set)  
+* [Create connection using SSH tunnel](https://github.com/juliashibalko/robo-docs/wiki/Create-Connections#create-connection-to-replica-set)
 
 
 ## Create single connection 
