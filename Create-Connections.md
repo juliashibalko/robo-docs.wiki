@@ -5,7 +5,7 @@
 
 
 ## Create single connection 
-To create single connection to the server with running `mongod` instance, you need to open 'MongoDB Connections' window and click 'Create' link. [screenshot]
+To create single connection to the server with running `mongod` instance, open 'MongoDB Connections' window and click 'Create' link. [screenshot]
 > Tips: use `Ctrl+N` to open Connections window
 
 Next fields are available for editing on the 'Connection' tab:  
@@ -13,7 +13,7 @@ Next fields are available for editing on the 'Connection' tab:
  Field Name | Description    
  :--- | :---    
  Name | Choose any connection name that will help you to identify this connection     
- Address | Specify `host` and `port` of MongoDB server. Host can be either IPv4, IPv6 or domain name 
+ Address | Specify `host` and `port` of MongoDB server. Host can be either IPv4, IPv6, or domain name 
    
       
  
@@ -27,7 +27,7 @@ Next fields are available for editing on the 'Connection' tab:
 >use next address:  
 >`testdom.mongolab.com:27202`  
 
-:exclamation: **Note:** for now we have disabled feature that allows user to connect from URL string. So if you have next URL `mongodb://db.examplename.net:27017/`, you need to set next address on the Connections Settings window: `db.examplename.net:27017`
+:exclamation: **Note:** for now we have disabled feature that allows user to connect from URL string. So if you have next URL `mongodb://db.examplename.net:27017/`, set next address on the Connections Settings window: `db.examplename.net:27017`
     
     
     
@@ -40,17 +40,17 @@ Next fields are available for editing on the 'Authentication' tab:
 
  Field Name | Description    
  :--- | :---    
- Database| Specifies the database in which the user is created     
- User Name | Specifies a username with which to authenticate to a MongoDB database that uses authentication. 
- Password | Specifies a password with which to authenticate to a MongoDB database that uses authentication.   
- Auth Mechanism | Specifies the authentication mechanism the `mongo` instance uses to authenticate to the `mongod` or `mongos`.
+ Database| Database in which the user is created     
+ User Name | Username with which to authenticate to a MongoDB database that uses authentication. 
+ Password | Password with which to authenticate to a MongoDB database that uses authentication.   
+ Auth Mechanism | Authentication mechanism the `mongo` instance uses to authenticate to the `mongod` or `mongos`.
    
       
 #####Authentication Mechanism
  Mechanism Name | Description | Versions supported in        
  :--- | :--- | :---    
- SCRAM-SHA-1    | Password-based challenge–response authentication mechanism |  From 3.0 and the recent.      
- MongoDB-CR     | Challenge-response mechanism that authenticates users through passwords | Up to 2.6 incl. 
+ SCRAM-SHA-1 | Password-based challenge–response authentication mechanism |  From 3.0 and the recent.      
+ MongoDB-CR | Challenge-response mechanism that authenticates users through passwords | Up to 2.6 incl. 
 
 To learn more about Authentication mechanisms follow [the next link](https://docs.mongodb.com/manual/core/authentication-mechanisms/).
 
