@@ -30,7 +30,8 @@ Next fields are available for editing on the 'Connection' tab:
 :exclamation: **Note:** for now we have disabled feature that allows user to connect from URL string. So if you have next URL `mongodb://db.examplename.net:27017/`, set next address on the Connections Settings window: `db.examplename.net:27017`
     
     
-    
+      
+ 
 ## Create single connection with authorization enabled
 If 'mongod' process is running with option `--auth`, authentication need to be performed. 
 To create such connection, open 'MongoDB Connections' window and click 'Create' link. [screenshot] Specify connection name and address on 'Connection' tab.   
