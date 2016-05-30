@@ -6,6 +6,7 @@
 
 ## Create single connection 
 To create single connection to the server with running `mongod` instance, open *MongoDB Connections* window and click *Create* link. [screenshot]
+
 > Tips: use `Ctrl+N` to open Connections window
 
 Next fields are available for editing on the *Connection* tab:  
@@ -23,9 +24,9 @@ Next fields are available for editing on the *Connection* tab:
 >`127.0.0.1:27018`  
   
 
->To connect to a remote server running on _testdom.mongolab.com_ on port _27202_ hosted on [mLab](https://mlab.com/)  
+>To connect to a remote server running on _example.mongolab.com_ on port _27202_ hosted on [mLab](https://mlab.com/)  
 >use next address:  
->`testdom.mongolab.com:27202`  
+>`example.mongolab.com:27202`  
 
 :exclamation: **Note:** for now we have disabled feature that allows user to connect from URL string. So if you have next URL `mongodb://db.examplename.net:27017/`, set next address on the Connections Settings window: `db.examplename.net:27017`
     
@@ -35,7 +36,7 @@ Next fields are available for editing on the *Connection* tab:
 ## Create single connection with authorization enabled
 If `mongod` process is running with option `--auth`, authentication need to be performed. 
 To create such connection, open *MongoDB Connections* window and click *Create* link. [screenshot] Specify connection name and address on *Connection* tab.   
-To perform authentication switch to *Authentication* tab, check *Perform authentication* and fill in all fields.   
+To perform authentication switch to *Authentication* tab, check *Perform authentication* and fill in all necessary fields.   
 
 Next fields are available for editing on the *Authentication* tab:  
 
@@ -53,11 +54,13 @@ Next fields are available for editing on the *Authentication* tab:
  SCRAM-SHA-1 | Password-based challenge–response authentication mechanism |  From 3.0 and the recent.      
  MongoDB-CR | Challenge-response mechanism that authenticates users through passwords | Up to 2.6 incl. 
 
-To learn more about Authentication mechanisms follow [the next link](https://docs.mongodb.com/manual/core/authentication-mechanisms/).
+To learn more about Authentication mechanisms follow [mongoDB documentation](https://docs.mongodb.com/manual/core/authentication-mechanisms/).
 
 
 
-## Create connection to Replica Set
+## Create connection to Replica Set   
+Replication is the process of synchronizing data across multiple servers.
+
 
 
 ## Create connection using SSH tunnel
