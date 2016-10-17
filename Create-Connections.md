@@ -1,7 +1,8 @@
 * [Create single connection](https://github.com/juliashibalko/robo-docs/wiki/Create-Connections#create-single-connection)
 * [Create single connection with authentication enabled](https://github.com/juliashibalko/robo-docs/wiki/Create-Connections#create-single-connection-with-authorization-enabled)  
+* [Create connection using SSH tunnel](https://github.com/juliashibalko/robo-docs/wiki/Create-Connections#create-connection-using-ssh-tunnel)   
+* [Create connection using SSL](https://github.com/juliashibalko/robo-docs/wiki/Create-Connections#create-connection-using-ssl)   
 * [Create connection to Replica Set](https://github.com/juliashibalko/robo-docs/wiki/Create-Connections#create-connection-to-replica-set)  
-* [Create connection using SSH tunnel](https://github.com/juliashibalko/robo-docs/wiki/Create-Connections#create-connection-to-replica-set)
 
 
 ## Create single connection 
@@ -28,7 +29,7 @@ Next fields are available for editing on the *Connection* tab:
 >use next address:  
 >`example.mongolab.com:27202`  
 
-:exclamation: **Note:** for now we have disabled feature that allows user to connect from URL string. So if you have next URL `mongodb://db.examplename.net:27017/`, set next address on the Connections Settings window: `db.examplename.net:27017`
+:exclamation: **Note:** for now we have disabled feature that allows user to connect from URI ([proper ticket on gitHub](https://github.com/paralect/robomongo/issues/600)). Please refer to [MongoDB documentation](https://docs.mongodb.com/manual/reference/connection-string/) to see more information.
     
     
       
@@ -55,12 +56,19 @@ Next fields are available for editing on the *Authentication* tab:
  MongoDB-CR | Challenge-response mechanism that authenticates users through passwords | Up to 2.6 incl. 
 
 To learn more about Authentication mechanisms follow [mongoDB documentation](https://docs.mongodb.com/manual/core/authentication-mechanisms/).
+   
+   
+    
+## Create connection using SSH tunnel    
+    
+    
 
-
-
+## Create connection using SSL    
+    
+    
+    
 ## Create connection to Replica Set   
 Replication is the process of synchronizing data across multiple servers.
 
 
 
-## Create connection using SSH tunnel
