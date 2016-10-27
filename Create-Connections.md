@@ -7,7 +7,7 @@
 
 ## Create single connection 
 To create single connection to the server click *File > Connect* to open *MongoDB Connections* window and click *Create* link. 
-
+![create-connection](https://github.com/juliashibalko/robo-docs/blob/master/images/create-connection-cropped.png)
 
 > Tips: use `Ctrl+N (cmd + N)` to open Connections window
 
@@ -23,7 +23,7 @@ Next fields are available for editing on the *Connection* tab:
 #####Example   
 To connect to `mongod` running on the _local_ machine on port _27018_ :  
 you would use an address contains the following:  
-`127.0.0.1:27018`  
+`127.0.0.1:27018` or `localhost:27018`   
   
 
 To connect to a remote server running on _example.mongolab.com_ on port _27202_ hosted on [mLab](https://mlab.com/)  
@@ -61,7 +61,34 @@ To learn more about Authentication mechanisms follow [mongoDB documentation](htt
    
     
 ## Create connection using SSH tunnel    
-    
+Robomongo supports connections that are using SSH tunneling (port forwarding via SSH). 
+To set up connection via SSH create single connection and enable *SSH* tab. 
+[screenshot]    
+
+Fields described below are available for editing on the *SSH* tab:  
+
+ Field Name | Sub-field Name | Description    
+ :--- | :--- | :---       
+ SSH Address     |  | Database in which the user is created
+  | SSH Host | Database in which the user is created     
+  | SSH Port | Da  
+ SSH User Name   |   | Username with which to authenticate to a MongoDB database that uses authentication. 
+ SSH Auth Method |   | Password with which to authenticate to a MongoDB database that uses authentication.   
+  | Private Key | Authentication mechanism the `mongo` instance uses to authenticate to the `mongod` or `mongos`.   
+  | Passphrase | Authentication mechanism the `mongo` instance uses to authenticate to the `mongod` or `mongos`.    
+  | Password | Authentication mechanism the `mongo` instance uses to authenticate to the `mongod` or `mongos`.    
+ 
+Ask for passphrase/password each time
+      
+#####Example   
+To connect to `mongod` instance running on the remote host (*examplehost.com:37017*) via SSH with authentication by private key (*id_rsa*) with passphrase use next settings:  
+For SSH tab:
+[screenshot]
+For Connection tab:
+[screenshot]  
+  
+
+ 
     
 
 ## Create connection using SSL    
