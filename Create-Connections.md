@@ -6,9 +6,10 @@
 
 
 ## Create single connection 
-To create single connection to the server with running `mongod` instance, open *MongoDB Connections* window and click *Create* link. [screenshot]
+To create single connection to the server click *File > Connect* to open *MongoDB Connections* window and click *Create* link. 
 
-> Tips: use `Ctrl+N` to open Connections window
+
+> Tips: use `Ctrl+N (cmd + N)` to open Connections window
 
 Next fields are available for editing on the *Connection* tab:  
 
@@ -19,21 +20,21 @@ Next fields are available for editing on the *Connection* tab:
    
       
  
->#####Example   
->To connect to `mongod` running on the _local_ machine on port _27018_ :  
->you would use an address contains the following:  
->`127.0.0.1:27018`  
+#####Example   
+To connect to `mongod` running on the _local_ machine on port _27018_ :  
+you would use an address contains the following:  
+`127.0.0.1:27018`  
   
 
->To connect to a remote server running on _example.mongolab.com_ on port _27202_ hosted on [mLab](https://mlab.com/)  
->use next address:  
->`example.mongolab.com:27202`  
+To connect to a remote server running on _example.mongolab.com_ on port _27202_ hosted on [mLab](https://mlab.com/)  
+use next address:  
+`example.mongolab.com:27202`  
 
 :exclamation: **Note:** for now we have disabled feature that allows user to connect from URI ([proper ticket on gitHub](https://github.com/paralect/robomongo/issues/600)). Please refer to [MongoDB documentation](https://docs.mongodb.com/manual/reference/connection-string/) to see more information.
     
-    
+       
       
- 
+    
 ## Create single connection with authorization enabled
 If `mongod` process is running with option `--auth`, authentication need to be performed. 
 To create such connection, open *MongoDB Connections* window and click *Create* link. [screenshot] Specify connection name and address on *Connection* tab.   
