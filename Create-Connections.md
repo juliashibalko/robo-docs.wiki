@@ -6,7 +6,8 @@
 
 
 ## Create single connection 
-To create single connection to the server click *File > Connect* to open *MongoDB Connections* window and click *Create* link. 
+To create single connection to the server click *File > Connect* to open *MongoDB Connections* window and click *Create* link.   
+
 ![create-connection](https://github.com/juliashibalko/robo-docs/blob/master/images/create-connection-cropped.png)
 
 > Tips: use `Ctrl+N (cmd + N)` to open Connections window
@@ -20,7 +21,7 @@ Next fields are available for editing on the *Connection* tab:
    
       
  
-#####Example   
+####Example   
 To connect to `mongod` running on the _local_ machine on port _27018_ :  
 you would use an address contains the following:  
 `127.0.0.1:27018` or `localhost:27018`   
@@ -37,8 +38,11 @@ use next address:
     
 ## Create single connection with authorization enabled
 If `mongod` process is running with option `--auth`, authentication need to be performed. 
-To create such connection, open *MongoDB Connections* window and click *Create* link. [screenshot] Specify connection name and address on *Connection* tab.   
+To create such connection, open *MongoDB Connections* window and click *Create* link. 
+Specify connection name and address on *Connection* tab.   
 To perform authentication switch to *Authentication* tab, check *Perform authentication* and fill in all necessary fields.   
+   
+![auth-connection](https://github.com/juliashibalko/robo-docs/blob/master/images/create-auth-conn.png)
 
 Next fields are available for editing on the *Authentication* tab:  
 
@@ -50,7 +54,7 @@ Next fields are available for editing on the *Authentication* tab:
  Auth Mechanism | Authentication mechanism the `mongo` instance uses to authenticate to the `mongod` or `mongos`.
    
       
-#####Authentication Mechanism
+####Authentication Mechanism
  Mechanism Name | Description | Versions supported in        
  :--- | :--- | :---    
  SCRAM-SHA-1 | Password-based challenge–response authentication mechanism |  From 3.0 and the recent.      
@@ -62,30 +66,32 @@ To learn more about Authentication mechanisms follow [mongoDB documentation](htt
     
 ## Create connection using SSH tunnel    
 Robomongo supports connections that are using SSH tunneling (port forwarding via SSH). 
-To set up connection via SSH create single connection and enable *SSH* tab. 
-[screenshot]    
-
+To set up connection via SSH create single connection, enable *SSH* tab and fill in required fields. 
+     
 Fields described below are available for editing on the *SSH* tab:  
 
  Field Name | Sub-field Name | Description    
  :--- | :--- | :---       
- SSH Address     |  | Database in which the user is created
-  | SSH Host | Database in which the user is created     
-  | SSH Port | Da  
+ SSH Address     |  | 
+  | SSH Host | Host of remote MongoDB server. Host can be either IPv4, IPv6, or domain name     
+  | SSH Port | Port used by SSH protocol. Default value is `22` and usually it stays the same for all connections.  
  SSH User Name   |   | Username with which to authenticate to a MongoDB database that uses authentication. 
- SSH Auth Method |   | Password with which to authenticate to a MongoDB database that uses authentication.   
-  | Private Key | Authentication mechanism the `mongo` instance uses to authenticate to the `mongod` or `mongos`.   
-  | Passphrase | Authentication mechanism the `mongo` instance uses to authenticate to the `mongod` or `mongos`.    
-  | Password | Authentication mechanism the `mongo` instance uses to authenticate to the `mongod` or `mongos`.    
+ SSH Auth Method |   |    
+  | Private Key | Authentication mechanism   
+  | Passphrase | Authentication mechanism     
+  | Password | Password with which to authenticate to a MongoDB database that uses authentication.    
  
 Ask for passphrase/password each time
       
-#####Example   
-To connect to `mongod` instance running on the remote host (*examplehost.com:37017*) via SSH with authentication by private key (*id_rsa*) with passphrase use next settings:  
-For SSH tab:
-[screenshot]
-For Connection tab:
-[screenshot]  
+####Example   
+Need to connect to `mongod` instance running on the remote host (*examplehost.com:37017*) as user *usertest* via SSH with private key authentication (*id_rsa*) protected by passphrase.  use next settings:  
+For SSH tab:    
+
+![ssh-tab](https://github.com/juliashibalko/robo-docs/blob/master/images/create-ssh-conn-sshtab.png)   
+
+For Connection tab:   
+
+![connection-tab](https://github.com/juliashibalko/robo-docs/blob/master/images/create-ssh-conn-connectiontab.png) 
   
 
  
