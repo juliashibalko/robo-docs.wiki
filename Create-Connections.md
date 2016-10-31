@@ -8,7 +8,7 @@
 ## Create single connection 
 To create single connection to the server click *File > Connect* to open *MongoDB Connections* window and click *Create* link.   
 
-![create-connection](https://github.com/juliashibalko/robo-docs/blob/master/images/create-connection-cropped.png)
+![create-connection](https://github.com/juliashibalko/robo-docs/blob/master/images/final/create-connection-cropped.png)
 
 > Tips: use `Ctrl+N (cmd + N)` to open Connections window
 
@@ -42,7 +42,7 @@ To create such connection, open *MongoDB Connections* window and click *Create* 
 Specify connection name and address on *Connection* tab.   
 To perform authentication switch to *Authentication* tab, check *Perform authentication* and fill in all necessary fields.   
    
-![auth-connection](https://github.com/juliashibalko/robo-docs/blob/master/images/create-auth-conn.png)
+![auth-connection](https://github.com/juliashibalko/robo-docs/blob/master/images/final/create-auth-conn.png)
 
 Next fields are available for editing on the *Authentication* tab:  
 
@@ -87,11 +87,11 @@ Ask for passphrase/password each time
 Need to connect to `mongod` instance running on the remote host (*examplehost.com:37017*) as user *usertest* via SSH with private key authentication (*id_rsa*) protected by passphrase.  use next settings:  
 For SSH tab:    
 
-![ssh-tab](https://github.com/juliashibalko/robo-docs/blob/master/images/create-ssh-conn-sshtab.png)   
+![ssh-tab](https://github.com/juliashibalko/robo-docs/blob/master/images/final/create-ssh-conn-sshtab.png)   
 
 For Connection tab:   
 
-![connection-tab](https://github.com/juliashibalko/robo-docs/blob/master/images/create-ssh-conn-connectiontab.png) 
+![connection-tab](https://github.com/juliashibalko/robo-docs/blob/master/images/final/create-ssh-conn-connectiontab.png) 
   
 
     
