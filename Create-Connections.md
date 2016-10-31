@@ -21,7 +21,7 @@ Next fields are available for editing on the *Connection* tab:
    
       
  
-####Example   
+#### Example   
 To connect to `mongod` running on the _local_ machine on port _27018_ :  
 you would use an address contains the following:  
 `127.0.0.1:27018` or `localhost:27018`   
@@ -31,8 +31,7 @@ To connect to a remote server running on _example.mongolab.com_ on port _27202_ 
 use next address:  
 `example.mongolab.com:27202`  
 
-:exclamation: **Note:** for now we have disabled feature that allows user to connect from URI ([proper ticket on gitHub](https://github.com/paralect/robomongo/issues/600)). Please refer to [MongoDB documentation](https://docs.mongodb.com/manual/reference/connection-string/) to see more information.
-    
+   
        
       
     
@@ -54,7 +53,7 @@ Next fields are available for editing on the *Authentication* tab:
  Auth Mechanism | Authentication mechanism the `mongo` instance uses to authenticate to the `mongod` or `mongos`.
    
       
-####Authentication Mechanism
+#### Authentication Mechanism
  Mechanism Name | Description | Versions supported in        
  :--- | :--- | :---    
  SCRAM-SHA-1 | Password-based challenge–response authentication mechanism |  From 3.0 and the recent.      
@@ -83,13 +82,13 @@ Fields described below are available for editing on the *SSH* tab:
  
 Ask for passphrase/password each time
       
-####Example   
-Need to connect to `mongod` instance running on the remote host (*examplehost.com:37017*) as user *usertest* via SSH with private key authentication (*id_rsa*) protected by passphrase.  use next settings:  
-For SSH tab:    
+#### Example   
+Need to connect to `mongod` instance running on the remote host (*examplehost.com:37017*) as user *usertest* via SSH with private key (*id_rsa*) protected by passphrase. Next settings will be applied:  
+- for SSH tab:    
 
 ![ssh-tab](https://github.com/juliashibalko/robo-docs/blob/master/images/final/create-ssh-conn-sshtab.png)   
 
-For Connection tab:   
+- for Connection tab:   
 
 ![connection-tab](https://github.com/juliashibalko/robo-docs/blob/master/images/final/create-ssh-conn-connectiontab.png) 
   
@@ -97,19 +96,19 @@ For Connection tab:
     
 
 ## Create connection using SSL    
-If you need to create connection with SSL encryption enabled, need to activate *SSL* tab.
+If your MongoDb deployment uses SSL, to create such connection uou need to fill in Connection tab with proper server address and activate *SSL* tab.
+Next table shows available SSL options: 
 
-
-Field Name | Sub-field Name | Description    
- :--- | :--- | :---       
- Authentication Method   |  | 
-  | Self-signed certificate |        
-  | Use CA Certificate |  
- Use PEM Cert./Key   |   | 
-  | PEM Certificate/Key: |
-  | Passphrase |
- CRL (Revocation List) |  |    
- Invalid Hostnames  |  |   
+Field Name | Sub-field Name | `mongo` option | Description |    
+ :--- | :--- | :--- | :---        
+ Authentication Method   |  | `--ssl` | Select the way how MongoDB will authenticate user for SSL encryption mode. 
+  | Self-signed certificate | `--sslAllowInvalidCertificates` | Bypasses the validation checks for server certificates and allows the use of invalid certificates.        
+  | Use CA Certificate | `--sslCAFile <filename>` | Specifies the .pem file that contains the root certificate chain from the Certificate Authority. Specify the file name of the .pem file using relative or absolute paths.  
+ Use PEM Cert./Key   |  |  | 
+  | PEM Certificate/Key: | `--sslPEMKeyFile <filename>` | 
+  | Passphrase | `--sslPEMKeyPassword <value>` |  
+ CRL (Revocation List) |  | `--sslCRLFile <filename>` |    
+ Invalid Hostnames  |  | `--sslAllowInvalidHostnames` |   
  
  
 
