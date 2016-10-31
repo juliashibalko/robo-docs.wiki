@@ -94,15 +94,33 @@ For Connection tab:
 ![connection-tab](https://github.com/juliashibalko/robo-docs/blob/master/images/create-ssh-conn-connectiontab.png) 
   
 
- 
     
 
 ## Create connection using SSL    
-    
-    
+If you need to create connection with SSL encryption enabled, need to activate *SSL* tab.
+
+
+Field Name | Sub-field Name | Description    
+ :--- | :--- | :---       
+ Authentication Method   |  | 
+  | Self-signed certificate |        
+  | Use CA Certificate |  
+ Use PEM Cert./Key   |   | 
+  | PEM Certificate/Key: |
+  | Passphrase |
+ CRL (Revocation List) |  |    
+ Invalid Hostnames  |  |   
+ 
+ 
+
     
 ## Create connection to Replica Set   
-Replication is the process of synchronizing data across multiple servers.
+Replication is the process of synchronizing data across multiple servers. From version 1.0.0 Robomongo supports connection to Replica Set in a single step.
 
 
+Field Name | Sub-field Name | Description    
+ :--- | :--- | :---       
+ |  | 
+  
+ 
 
