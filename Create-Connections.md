@@ -6,7 +6,7 @@
 
 
 ## Create single connection 
-To create single connection to the server click *File > Connect* to open *MongoDB Connections* window and click *Create* link.   
+To create single connection to the server click *File > Connect* to open *MongoDB Connections* window and click *Create* link. **Once you are connected, you can see all the items in your database under Collections**.   
 
 ![create-connection](https://github.com/juliashibalko/robo-docs/blob/master/images/final/create-connection-cropped.png)
 
@@ -16,6 +16,7 @@ Next fields are available for editing on the *Connection* tab:
 
  Field Name | Description    
  :--- | :---    
+ Type | Select type of connection: direct or replica set (sharded clusters)   
  Name | Choose any connection name that will help you to identify this connection     
  Address | Specify `host` and `port` of MongoDB server. Host can be either IPv4, IPv6, or domain name 
    
@@ -39,7 +40,7 @@ use next address:
 If `mongod` process is running with option `--auth`, authentication need to be performed. 
 To create such connection, open *MongoDB Connections* window and click *Create* link. 
 Specify connection name and address on *Connection* tab.   
-To perform authentication switch to *Authentication* tab, check *Perform authentication* and fill in all necessary fields.   
+To perform authentication switch to *Authentication* tab, check *Perform authentication* and fill in all necessary fields. **Once you are connected, you can see all the items in your database under Collections.**  
    
 ![auth-connection](https://github.com/juliashibalko/robo-docs/blob/master/images/final/create-auth-conn.png)
 
@@ -65,7 +66,7 @@ To learn more about Authentication mechanisms follow [mongoDB documentation](htt
     
 ## Create connection using SSH tunnel    
 Robomongo supports connections that are using SSH tunneling (port forwarding via SSH). 
-To set up connection via SSH create single connection, enable *SSH* tab and fill in required fields. 
+To set up connection via SSH create single connection, enable *SSH* tab and fill in required fields. **Once you are connected, you can see all the items in your database under Collections.** 
      
 Fields described below are available for editing on the *SSH* tab:  
 
@@ -96,7 +97,7 @@ Need to connect to `mongod` instance running on the remote host (*examplehost.co
     
 
 ## Create connection using SSL    
-If your MongoDb deployment uses SSL, to create such connection uou need to fill in Connection tab with proper server address and activate *SSL* tab.
+If your MongoDB deployment uses SSL, to create such connection you need to fill in Connection tab with proper server address and activate *SSL* tab. **Once you are connected, you can see all the items in your database under Collections.**
 Next table shows available SSL options: 
 
 Field Name | Sub-field Name | `mongo` option | Description |    
@@ -115,6 +116,7 @@ Field Name | Sub-field Name | `mongo` option | Description |
     
 ## Create connection to Replica Set   
 Replication is the process of synchronizing data across multiple servers. From version 1.0.0 Robomongo supports connection to Replica Set in a single step.
+**Once you are connected, you can see all the items in your database under Collections.**
 
 
 Field Name | Sub-field Name | Description    
