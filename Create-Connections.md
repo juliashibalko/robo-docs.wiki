@@ -4,13 +4,13 @@
 * [Create connection using SSL](https://github.com/juliashibalko/robo-docs/wiki/Create-Connections#create-connection-using-ssl)   
 * [Create connection to Replica Set](https://github.com/juliashibalko/robo-docs/wiki/Create-Connections#create-connection-to-replica-set)  
 
+To create any type of connections select *File > Connect* in menu to open *MongoDB Connections* window and click *Create* link.
+> Tip: use `Ctrl+N (cmd + N)` to open Connections window
+   
+![create-conn](https://github.com/juliashibalko/robo-docs/blob/master/images/final/create-connection-cropped.png)
 
 ## Create single connection 
-To create single connection to the server click *File > Connect* to open *MongoDB Connections* window and click *Create* link. **Once you are connected, you can see all the items in your database under Collections**.   
-
-![create-connection](https://github.com/juliashibalko/robo-docs/blob/master/images/final/create-connection-cropped.png)
-
-> Tips: use `Ctrl+N (cmd + N)` to open Connections window
+To create single connection open *MongoDB Connections* window and click *Create* link. **Once you are connected, you can see all the items in your database under Collections**.   
 
 Next fields are available for editing on the *Connection* tab:  
 
@@ -97,6 +97,7 @@ Need to connect to `mongod` instance running on the remote host (*examplehost.co
     
 
 ## Create connection using SSL    
+A full description of SSL and certificates is beyond the scope of this article. 
 If your MongoDB deployment uses SSL, to create such connection you need to fill in Connection tab with proper server address and activate *SSL* tab. **Once you are connected, you can see all the items in your database under Collections.**
 Next table shows available SSL options: 
 
@@ -115,7 +116,8 @@ Field Name | Sub-field Name | `mongo` option | Description |
 
     
 ## Create connection to Replica Set   
-Replication is the process of synchronizing data across multiple servers. From version 1.0.0 Robomongo supports connection to Replica Set in a single step.
+Replication is the process of synchronizing data across multiple servers. From version 1.0.0 Robomongo supports connection to Replica Set in a single step. 
+To configure the connection on *Connection* tab select *type: Replica Set or Sharded Clusters* 
 **Once you are connected, you can see all the items in your database under Collections.**
 
 
