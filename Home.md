@@ -7,5 +7,5 @@ Table of Contents:
 + Get started   
 + Installation Guide  
 + User Manual  
- * Create connection
-  
+ * Create Connection
+ * .config File Structure 
